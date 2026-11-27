@@ -1,2 +1,5 @@
-# PPS-Lab-Assignments
-BTech Sem 1 PPS Lab Programs
+PPS Lab Assignments 
+Name: Mishthi Doomra
+Course: BTech Sem1 
+Subject: PPS
+Programming Language C 
